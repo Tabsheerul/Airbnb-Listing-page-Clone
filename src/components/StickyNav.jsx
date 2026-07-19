@@ -55,8 +55,9 @@ const StickyNav = ({ nights = 0, pricePerNight = 4999, totalPrice = 0 }) => {
   ];
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-[100] bg-white border-b border-gray-200 shadow-sm transition-transform duration-300 ease-in-out transform translate-y-0">
-      <div className="max-w-[1280px] mx-auto px-10 md:px-20 hidden md:flex items-center justify-between h-20">
+    <>
+      <div className="hidden md:block fixed top-0 left-0 right-0 z-[100] bg-white border-b border-gray-200 shadow-sm transition-transform duration-300 ease-in-out transform translate-y-0">
+        <div className="max-w-[1280px] mx-auto px-5 md:px-20 flex items-center justify-between h-20">
         {/* Left Side: Links */}
         <div className="flex items-center gap-6 h-full">
           {navItems.map(item => (
@@ -103,7 +104,30 @@ const StickyNav = ({ nights = 0, pricePerNight = 4999, totalPrice = 0 }) => {
           </button>
         </div>
       </div>
-    </div>
+      
+      {/* Mobile Bottom Bar */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-5 py-4 flex items-center justify-between shadow-[0_-2px_10px_rgba(0,0,0,0.05)] z-[100]">
+        <div className="flex flex-col">
+            <div className="text-[15px] text-[#222222]">
+              {nights > 0 ? (
+                <>
+                  <span className="font-semibold text-[16px]">₹{totalPrice.toLocaleString('en-IN')}</span> <span className="font-normal text-[14px]">for {nights} night{nights !== 1 ? 's' : ''}</span>
+                </>
+              ) : (
+                <>
+                  <span className="font-semibold text-[16px]">₹{Math.round(pricePerNight).toLocaleString('en-IN')}</span> <span className="font-normal text-[14px]">night</span>
+                </>
+              )}
+            </div>
+            <div className="flex items-center gap-1 text-[13px] font-medium text-[#222222]">
+              <span className="text-[#717171] underline cursor-pointer hover:text-[#222222]">Oct 2 - 7</span>
+            </div>
+        </div>
+        <button className="bg-[#E61E4D] hover:bg-[#D70466] text-white font-semibold text-[16px] px-8 py-3 rounded-lg transition-colors cursor-pointer active:scale-95">
+          Reserve
+        </button>
+      </div>
+    </>
   );
 };
 

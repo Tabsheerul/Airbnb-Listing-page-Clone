@@ -2,7 +2,7 @@ import React from 'react';
 
 const ThingsToKnow = () => {
   return (
-    <div className="max-w-[1280px] mx-auto px-10 md:px-20 pt-12 border-t border-gray-200">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-20 py-12 border-t border-gray-200">
       <h2 className="text-[22px] font-bold tracking-tight text-[#222222] mb-6">Things to know</h2>
       
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-[60px] text-[#222222]">

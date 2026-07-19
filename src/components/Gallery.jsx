@@ -95,7 +95,7 @@ const Gallery = () => {
   };
 
   return (
-    <div className="max-w-[1280px] mx-auto px-10 md:px-20 pt-8 pb-2">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-20 pt-6 md:pt-8 pb-2">
       <div className="flex justify-between items-end mb-6">
         <h1 className="text-[26px] font-semibold text-[#222222]">
           {data.title}
@@ -112,9 +112,9 @@ const Gallery = () => {
         </div>
       </div>
 
-      <div className="flex h-[355px] gap-2 rounded-xl overflow-hidden relative group">
+      <div className="flex flex-col md:flex-row h-[250px] sm:h-[300px] md:h-[355px] gap-2 md:rounded-xl overflow-hidden relative group -mx-5 md:mx-0">
         {/* Main large image */}
-        <div className="w-1/2 h-full cursor-pointer relative overflow-hidden" onClick={() => setCurrentSliderIndex(0)}>
+        <div className="w-full md:w-1/2 h-full cursor-pointer relative overflow-hidden" onClick={() => setCurrentSliderIndex(0)}>
           <img 
             src={image1} 
             alt="Main" 
@@ -124,7 +124,7 @@ const Gallery = () => {
         </div>
 
         {/* Right side 2x2 grid */}
-        <div className="w-1/2 h-full grid grid-cols-2 grid-rows-2 gap-2 relative">
+        <div className="hidden md:grid w-1/2 h-full grid-cols-2 grid-rows-2 gap-2 relative">
           <div className="w-full h-full cursor-pointer overflow-hidden relative" onClick={() => setCurrentSliderIndex(1)}>
             <img src={image2} alt="Sub 1" className="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-300" />
             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors pointer-events-none" />

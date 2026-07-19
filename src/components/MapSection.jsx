@@ -28,7 +28,7 @@ const MapSection = () => {
   const position = [15.5242253, 73.7645107];
 
   return (
-    <div className="max-w-[1280px] mx-auto px-10 md:px-20 py-12 border-t border-gray-200">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-20 py-12 border-t border-gray-200">
       <h2 className="text-[22px] font-semibold text-[#222222] mb-1">Where you'll be</h2>
       <div className="text-[16px] text-[#222222] mb-6">Candolim, Goa, India</div>
       

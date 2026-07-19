@@ -13,7 +13,7 @@ const HostSection = () => {
   ];
 
   return (
-    <div className="max-w-[1280px] mx-auto px-10 md:px-20 py-12 border-t border-gray-200">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-20 py-12 border-t border-gray-200">
       
       <div className="flex flex-col lg:flex-row gap-10 lg:gap-[70px] items-start">
         

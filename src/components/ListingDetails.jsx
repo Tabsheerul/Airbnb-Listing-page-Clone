@@ -195,7 +195,7 @@ const ListingDetails = ({ dateRange, setDateRange, guests, setGuests, nights, pr
   }, [showAmenities, showAboutModal]);
 
   return (
-    <div className="max-w-[1280px] mx-auto px-10 md:px-20 pt-6 pb-12 flex flex-col md:flex-row gap-10 lg:gap-20">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-20 pt-6 pb-12 flex flex-col md:flex-row gap-10 lg:gap-20">
       
       {/* Left Column */}
       <div className="w-full md:w-[60%] lg:w-[65%]">
@@ -640,7 +640,7 @@ const ListingDetails = ({ dateRange, setDateRange, guests, setGuests, nights, pr
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.98 }}
               transition={{ duration: 0.25, ease: "easeOut" }}
-              className="bg-white w-full max-w-[800px] h-[88vh] rounded-2xl flex flex-col shadow-xl mx-4"
+              className="bg-white w-full h-[100dvh] md:h-[88vh] md:max-w-[800px] md:rounded-2xl flex flex-col shadow-xl"
               onClick={(e) => e.stopPropagation()}
             >
             {/* Modal Header */}
@@ -776,7 +776,7 @@ const ListingDetails = ({ dateRange, setDateRange, guests, setGuests, nights, pr
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.98 }}
               transition={{ duration: 0.25, ease: "easeOut" }}
-              className="bg-white w-full max-w-[800px] h-[90vh] rounded-2xl flex flex-col shadow-xl mx-4"
+              className="bg-white w-full h-[100dvh] md:h-[90vh] md:max-w-[800px] md:rounded-2xl flex flex-col shadow-xl"
               onClick={(e) => e.stopPropagation()}
             >
             <div className="flex items-center p-6 pb-2">

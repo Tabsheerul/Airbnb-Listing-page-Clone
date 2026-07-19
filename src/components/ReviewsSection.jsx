@@ -120,7 +120,7 @@ const ReviewsSection = () => {
   };
 
   return (
-    <div className="max-w-[1280px] mx-auto px-10 md:px-20 py-12 border-t border-gray-200">
+    <div className="max-w-[1280px] mx-auto px-5 md:px-20 py-12 border-t border-gray-200">
       {/* Header Section */}
       <div className="text-center mb-2">
         <div className="flex items-center justify-center gap-4 md:gap-8 mb-2">

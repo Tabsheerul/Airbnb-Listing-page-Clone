@@ -25,7 +25,7 @@ function App() {
   const totalPrice = Math.round(pricePerNight * nights);
 
   return (
-    <div className="min-h-screen text-[#222222]">
+    <div className="min-h-screen text-[#222222] pb-24 md:pb-0">
       <Header />
       <StickyNav nights={nights} pricePerNight={pricePerNight} totalPrice={totalPrice} />
       <main>
